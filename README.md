@@ -106,3 +106,8 @@ npm run db:migrate        # Apply Drizzle migrations to Neon (DATABASE_URL_UNPOO
 - **No force-push or auto-merge**: D4 updates branch refs strictly with `force: false` under optimistic concurrency checks; D5 creates PRs without merging or deleting branches.
 - **Provenance & Prompt Fencing**: Linked repository source files are anchored to verified branch commits via GitHub compare ancestry checks, SHA-256 verified on run submission, scanned for secrets, and fenced inside `<untrusted_source_files>`.
 - **Zero token exposure**: OAuth tokens are encrypted at rest with AES-256-GCM (`TOKEN_ENCRYPTION_KEY`), restricted to `"server-only"` modules, and redacted from logs and errors.
+- ## License
+
+ForgePilot is licensed under the [MIT License](LICENSE).
+
+You are free to use, modify, and distribute this software in accordance with the terms of the license.
